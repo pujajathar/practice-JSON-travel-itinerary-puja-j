@@ -1,0 +1,68 @@
+
+{
+  "Trip Name": "Trip to Europe",
+  
+   "Traveler": {
+                "name": "Alicia P.",
+                "contact": {
+                    "email": "aliciap@gmail.com",
+                    "phone": 4045552145
+                },
+   
+   "Destinations": [ 
+                {
+                "location": "Vienna",
+                "arrivalDate": "2026-08-15",
+                "departureDate": "2026-08-18",
+                "activities": [
+                    {
+                    "title": "Visit museums",
+                    "time": 3
+                    }, 
+                    {
+                    "title": "Tour Schonbrunn Palace", 
+                    "time": 4
+                    }
+                ]
+                
+            },
+                
+            {
+                "location": "Interlaken",
+                "arrivalDate": "2026-08-19",
+                "departureDate": "2026-08-22",
+                "activities": [
+                    {
+                    "title": "Scenic train rides",
+                    "time": 3
+                    }, 
+                    {
+                    "title": "Boat tours on alpine lakes",
+                    "time": 2
+                    }
+                ]
+            }
+   ]
+}        
+
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+}
