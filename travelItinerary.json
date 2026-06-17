@@ -14,6 +14,10 @@
                 "location": "Vienna",
                 "arrivalDate": "2026-08-15",
                 "departureDate": "2026-08-18",
+                "transporation": {
+                    "mode": "bus",
+                    "cost": "25.00"
+                },
                 "activities": [
                     {
                     "title": "Visit museums",
@@ -31,6 +35,10 @@
                 "location": "Interlaken",
                 "arrivalDate": "2026-08-19",
                 "departureDate": "2026-08-22",
+                "transportation": {
+                    "mode": "uber",
+                    "cost": "75.00"
+                },
                 "activities": [
                     {
                     "title": "Scenic train rides",
@@ -39,6 +47,25 @@
                     {
                     "title": "Boat tours on alpine lakes",
                     "time": 2
+                    }
+                ]
+            },
+            {
+                "location": "Italy",
+                "arrivalDate": "2026-08-24",
+                "departureDate": "2026-08-30",
+                "transpotation": {
+                    "mode": "train",
+                    "cost": "50.00"
+                },
+                "activities": [
+                    {
+                        "title": "Colosseum",
+                        "time": "10:00 AM"
+                    },
+                    {
+                        "title": "Vatican City",
+                        "time": "3:00 PM"
                     }
                 ]
             }
